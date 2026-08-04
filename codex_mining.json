@@ -1,23 +1,7 @@
 {
-    "script": "Codex HUD-V2",
-    "version": "3.2",
+    "script": "Codex Mining",
+    "version": "1.0",
     "changelog": [
-        "🛡️ Added stronger server-side validation for HUD events and consumable actions",
-        "🔒 Improved protection against invalid or manipulated client payloads",
-        "👤 Added safer character and player-state verification",
-        "🚫 Improved protection against unauthorized item-use requests",
-        "🔫 Added a dedicated weapon and ammunition HUD display",
-        "🎯 Added support for displaying the player's currently equipped weapon",
-        "📦 Added real-time loaded ammunition count with automatic reload and weapon-switch updates",
-        "⚙️ Added weapon HUD settings for visibility, positioning, sizing and custom colors",
-        "💾 HUD visibility preferences are now saved separately for every character",
-        "🙈 Disabled HUD elements now remain disabled after resource or server restarts",
-        "🖥️ Added persistence support for all HUD interface elements",
-        "🕒 Added missing Game Time visibility persistence",
-        "🔄 Improved HUD state restoration while the player is loading",
-        "🍖 Fixed food and drinks incorrectly restoring Hunger or Thirst directly to 100%",
-        "🥤 Consumables now correctly apply their individually configured values",
-        "⏳ Added protection against consuming items while the HUD is still loading",
-        "📊 Hunger and Thirst values remain capped at 100%"
+        " New Resource",
     ]
 }
