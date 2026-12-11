@@ -1,7 +1,9 @@
 {
-    "script": "Codex Mining",
-    "version": "1.0",
-    "changelog": [
-        " New Resource",
-    ]
+  "script": "Codex Mining",
+  "version": "3.3",
+  "changelog": [
+    "Added Reinforced and Prospector pickaxes alongside the Normal Pickaxe.",
+    "Each pickaxe now has configurable ore quantity, durability loss, and bonus mining XP.",
+    "The Reinforced Pickaxe has a configurable 20% chance to avoid durability loss on any dig."
+  ]
 }
